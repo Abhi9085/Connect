@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "608788222206",
+    "project_id": "connect-23c8d",
+    "storage_bucket": "connect-23c8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608788222206:android:d62efd229193c3a1dbd5af",
+        "android_client_info": {
+          "package_name": "com.abhinav.connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKGnflJA7Z52dbmDWjOQY0Cq4aOk2hu8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608788222206:android:046146767871dc66dbd5af",
+        "android_client_info": {
+          "package_name": "com.example.connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKGnflJA7Z52dbmDWjOQY0Cq4aOk2hu8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
